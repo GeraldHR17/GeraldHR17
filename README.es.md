@@ -6,6 +6,10 @@
 <a href="mailto:ghuertas.rodriguez.ing@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico"></a>
 <img src="https://img.shields.io/badge/Disponible-Posiciones_junior-16A34A?style=for-the-badge" alt="Disponible para posiciones junior">
 
+<br>
+
+<a href="https://github.com/GeraldHR17/GeraldHR17/blob/main/README.md">English</a> &nbsp;|&nbsp; <b>Español</b>
+
 </div>
 
 ## Sobre mí
@@ -95,8 +99,3 @@ Dos apps Android en Kotlin con Jetpack Compose: control de presupuesto (Firebase
 <tr><td><b>Correo</b></td><td><a href="mailto:ghuertas.rodriguez.ing@gmail.com">ghuertas.rodriguez.ing@gmail.com</a></td></tr>
 </table>
 
----
-
-<div align="center">
-<sub>English summary: Full Stack Developer (TypeScript, NestJS, Vue, React, Laravel) looking for a junior role. Native Spanish speaker, B2 English.</sub>
-</div>
