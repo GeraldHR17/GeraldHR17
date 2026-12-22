@@ -70,9 +70,9 @@ Document management system and public transparency portal for the Municipality o
 </tr>
 <tr>
 <td valign="top">
-<h3><a href="https://github.com/Josthyn-Villalobos-Sanchez-581/GradEm-UNA">GradEm-UNA</a></h3>
+<h3><a href="https://github.com/GeraldHR17/GradEm-UNA">GradEm-UNA</a></h3>
 <img src="https://img.shields.io/badge/Team_project-7C3AED?style=flat-square" alt="Team project"><br>
-<a href="https://github.com/Josthyn-Villalobos-Sanchez-581/GradEm-UNA"><img src="https://img.shields.io/badge/GitHub-View_repository-181717?style=flat-square&logo=github" alt="View the GradEm-UNA repository"></a>
+<a href="https://github.com/GeraldHR17/GradEm-UNA"><img src="https://img.shields.io/badge/GitHub-View_repository-181717?style=flat-square&logo=github" alt="View the GradEm-UNA repository"></a>
 </td>
 <td valign="top">
 Alumni management system built by a team of 5. My modules: Documents (upload and management), User Registration, Courses and Events.<br><br>
